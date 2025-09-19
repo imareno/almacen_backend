@@ -10,7 +10,7 @@ namespace Api._1.API.SystemControllers
         [AllowAnonymous]
         public ActionResult Status()
         {
-            return Ok("correcto viaticos");
+            return Ok("correcto almacen");
         }
     }
 }

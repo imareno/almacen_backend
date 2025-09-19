@@ -2,6 +2,7 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
+using Almacen._2.Common.Models.System;
 using Api._2.Common.Models.System;
 
 

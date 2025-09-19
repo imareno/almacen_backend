@@ -1,4 +1,4 @@
-﻿using Almacen._4.DataBase.DataBaseContext;
+﻿using Almacen._4.DataBase;
 using Microsoft.EntityFrameworkCore;
 
 namespace Almacen._1.Api.Extensions

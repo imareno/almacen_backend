@@ -1,4 +1,6 @@
-﻿using Api._1.API.Dto;
+﻿using Almacen._1.Api.DTO;
+using Almacen._2.Common.Models.System;
+using Api._1.API.Dto;
 using Api._1.API.Utils;
 using Api._2.Common.Models.System;
 using Api._3.Services;

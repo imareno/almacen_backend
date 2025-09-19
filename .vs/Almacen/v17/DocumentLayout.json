@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\2.common\\models\\almacenes\\ingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\2.common\\models\\almacenes\\ingreso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\4.database\\dao\\almacenes\\ingresosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\4.database\\dao\\almacenes\\ingresosdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\4.database\\dao\\entitydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\4.database\\dao\\entitydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\almacen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\almacen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\extensions\\dbcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\extensions\\dbcontextextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\4.database\\databasecontext\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\4.database\\databasecontext\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\4.database\\security\\logindao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\4.database\\security\\logindao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\systemcontrollers\\systemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\systemcontrollers\\systemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\systemcontrollers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\systemcontrollers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\2.common\\models\\profiles\\profiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\2.common\\models\\profiles\\profiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\extensions\\automapperextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\extensions\\automapperextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\extensions\\interfacesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\extensions\\interfacesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\utils\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\utils\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|d:\\unidad e\\proyectos\\almacenes\\almacen\\almacen\\1.api\\systemcontrollers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E0C6488-8FD3-42F6-82C5-206ECE22A502}|Almacen\\Almacen.csproj|solutionrelative:almacen\\1.api\\systemcontrollers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ingreso.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\2.Common\\Models\\Almacenes\\Ingreso.cs",
+              "RelativeDocumentMoniker": "Almacen\\2.Common\\Models\\Almacenes\\Ingreso.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\2.Common\\Models\\Almacenes\\Ingreso.cs",
+              "RelativeToolTip": "Almacen\\2.Common\\Models\\Almacenes\\Ingreso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:14:59.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IngresosDAO.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DAO\\Almacenes\\IngresosDAO.cs",
+              "RelativeDocumentMoniker": "Almacen\\4.DataBase\\DAO\\Almacenes\\IngresosDAO.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DAO\\Almacenes\\IngresosDAO.cs",
+              "RelativeToolTip": "Almacen\\4.DataBase\\DAO\\Almacenes\\IngresosDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:11:44.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "Almacen\\appsettings.Production.json",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.Production.json",
+              "RelativeToolTip": "Almacen\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T15:38:34.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Almacen.csproj",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\Almacen.csproj",
+              "RelativeDocumentMoniker": "Almacen\\Almacen.csproj",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\Almacen.csproj",
+              "RelativeToolTip": "Almacen\\Almacen.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T15:38:12.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.json",
+              "RelativeDocumentMoniker": "Almacen\\appsettings.json",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.json",
+              "RelativeToolTip": "Almacen\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T13:51:38.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SystemController.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\SystemController.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\SystemControllers\\SystemController.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\SystemController.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\SystemControllers\\SystemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:32:52.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Profiles.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\2.Common\\Models\\Profiles\\Profiles.cs",
+              "RelativeDocumentMoniker": "Almacen\\2.Common\\Models\\Profiles\\Profiles.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\2.Common\\Models\\Profiles\\Profiles.cs",
+              "RelativeToolTip": "Almacen\\2.Common\\Models\\Profiles\\Profiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:12:54.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AutoMapperExtension.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\AutoMapperExtension.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\Extensions\\AutoMapperExtension.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\AutoMapperExtension.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\Extensions\\AutoMapperExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:08:55.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Almacen\\appsettings.Development.json",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\appsettings.Development.json",
+              "RelativeToolTip": "Almacen\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T20:41:28.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntityDao.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DAO\\EntityDao.cs",
+              "RelativeDocumentMoniker": "Almacen\\4.DataBase\\DAO\\EntityDao.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DAO\\EntityDao.cs",
+              "RelativeToolTip": "Almacen\\4.DataBase\\DAO\\EntityDao.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEoAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T20:35:05.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbContextExtension.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\DbContextExtension.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\Extensions\\DbContextExtension.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\DbContextExtension.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\Extensions\\DbContextExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T20:34:50.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataBaseContext.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DataBaseContext\\DataBaseContext.cs",
+              "RelativeDocumentMoniker": "Almacen\\4.DataBase\\DataBaseContext\\DataBaseContext.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\DataBaseContext\\DataBaseContext.cs",
+              "RelativeToolTip": "Almacen\\4.DataBase\\DataBaseContext\\DataBaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T20:21:02.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginDao.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\Security\\LoginDao.cs",
+              "RelativeDocumentMoniker": "Almacen\\4.DataBase\\Security\\LoginDao.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\4.DataBase\\Security\\LoginDao.cs",
+              "RelativeToolTip": "Almacen\\4.DataBase\\Security\\LoginDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:43:17.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InterfacesExtension.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\InterfacesExtension.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\Extensions\\InterfacesExtension.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Extensions\\InterfacesExtension.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\Extensions\\InterfacesExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:36:21.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\SystemControllers\\LoginController.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\LoginController.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\SystemControllers\\LoginController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:38:41.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Utils\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\Utils\\JwtHelper.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\Utils\\JwtHelper.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\Utils\\JwtHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:28:09.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Almacen\\1.Api\\SystemControllers\\UsuariosController.cs",
+              "ToolTip": "D:\\UNIDAD E\\PROYECTOS\\almacenes\\Almacen\\Almacen\\1.Api\\SystemControllers\\UsuariosController.cs",
+              "RelativeToolTip": "Almacen\\1.Api\\SystemControllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:27:56.424Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
